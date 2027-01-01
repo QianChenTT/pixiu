@@ -1,6 +1,6 @@
 # Base image pinned by digest (the tag is for humans): a tag can be moved to a different image,
 # a digest can't. Dependabot/Renovate will propose bumps as PRs that go through the CI gate.
-FROM python:3.13-slim@sha256:3dd7cc108ec1493442514f5c2a871af6af0ec31d768ff6e378a93340c3b3db5f
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
