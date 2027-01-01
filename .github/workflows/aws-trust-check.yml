@@ -24,7 +24,7 @@ jobs:
     steps:
       # No checkout: the job never reads the repo's code
       - name: assume the deploy role with the GitHub token
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           # The ARN holds the account ID, so it is a secret and GitHub masks it in this public log
           role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
@@ -41,7 +41,7 @@ jobs:
       id-token: write
     steps:
       - name: assume the deploy role with the GitHub token
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ca-central-1
